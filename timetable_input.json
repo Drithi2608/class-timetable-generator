@@ -1,0 +1,78 @@
+{
+  "className": "Class 10-A",
+  "workingDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+  "periodsPerDay": 6,
+  "breakPeriod": 4,
+  "subjects": [
+    {
+      "subjectId": "SUB001",
+      "subjectName": "Mathematics",
+      "teacherName": "Mr. Ravi",
+      "periodsPerWeek": 4,
+      "isLab": false,
+      "requiresContinuousPeriods": false,
+      "continuousPeriodCount": 0,
+      "notAllowedPeriods": [5, 6]
+    },
+    {
+      "subjectId": "SUB002",
+      "subjectName": "Science",
+      "teacherName": "Ms. Anu",
+      "periodsPerWeek": 4,
+      "isLab": false,
+      "requiresContinuousPeriods": false,
+      "continuousPeriodCount": 0,
+      "notAllowedPeriods": []
+    },
+    {
+      "subjectId": "SUB003",
+      "subjectName": "English",
+      "teacherName": "Ms. Priya",
+      "periodsPerWeek": 4,
+      "isLab": false,
+      "requiresContinuousPeriods": false,
+      "continuousPeriodCount": 0,
+      "notAllowedPeriods": []
+    },
+        {
+          "subjectId": "SUB004",
+          "subjectName": "Social Studies",
+          "teacherName": "Ms. Kavya",
+          "periodsPerWeek": 4,
+          "isLab": false,
+          "requiresContinuousPeriods": false,
+          "continuousPeriodCount": 0,
+          "notAllowedPeriods": []
+        },
+        {
+          "subjectId": "SUB005",
+          "subjectName": "Telugu",
+          "teacherName": "Ms. Deepa",
+          "periodsPerWeek": 4,
+          "isLab": false,
+          "requiresContinuousPeriods": false,
+          "continuousPeriodCount": 0,
+          "notAllowedPeriods": []
+        },
+        {
+          "subjectId": "SUB006",
+          "subjectName": "Hindi",
+          "teacherName": "Ms. Neha",
+          "periodsPerWeek": 3,
+          "isLab": false,
+          "requiresContinuousPeriods": false,
+          "continuousPeriodCount": 0,
+          "notAllowedPeriods": []
+        },
+        {
+          "subjectId": "SUB007",
+          "subjectName": "Computer Science Lab",
+          "teacherName": "Mr. Kiran",
+          "periodsPerWeek": 2,
+          "isLab": true,
+          "requiresContinuousPeriods": true,
+          "continuousPeriodCount": 2,
+          "notAllowedPeriods": []
+        }
+  ]
+}
